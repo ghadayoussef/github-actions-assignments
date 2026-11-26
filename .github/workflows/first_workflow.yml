@@ -1,0 +1,15 @@
+name: first workflow
+on:
+  push:
+    branches:  [main]
+jobs:
+  print_name:
+    runs-on: ubuntu-latest # github runner
+    steps:
+      - name: print message
+        run: echo "this is a test message"
+
+      - name: create file
+        run: touch file.txt
+
+
